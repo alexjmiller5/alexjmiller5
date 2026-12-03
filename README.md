@@ -59,6 +59,7 @@
 
 ### Data Backups
 
+- 🛟 **[session-recovery](https://github.com/alexjmiller5/session-recovery)** - Encrypted offsite recovery for native coding agent conversations and task-linked work
 - ✈️ **[flighty-sync](https://github.com/alexjmiller5/flighty-sync)** - Read-only Flighty mirror with verified source backups
 - 📄 **[page-archiver](https://github.com/alexjmiller5/page-archiver)** - Capture public web pages as self-contained HTML and PNG with durable local intake
 - ⏳ **[screentime-backup](https://github.com/alexjmiller5/screentime-backup)** - Weekly launchd snapshots of the macOS Screen Time databases
