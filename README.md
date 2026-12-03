@@ -53,6 +53,7 @@
 
 ### Personal Automation
 
+- 📅 **[calendar-feeds](https://github.com/alexjmiller5/calendar-feeds)** - Tasks, trips, and events in iCal feeds and Google Calendar
 - 📷 **[shared-album-reminders](https://github.com/alexjmiller5/shared-album-reminders)** - Shared photo album reminder planning with a daily macOS module
 - ⌨️ **[ios-shortcuts](https://github.com/alexjmiller5/ios-shortcuts)** - iOS Shortcuts written in the Cherri language
 - 🔨 **[hammerspoon](https://github.com/alexjmiller5/hammerspoon)** - My Hammerspoon config: global & app-based macOS hotkeys with per-machine profiles
