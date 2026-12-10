@@ -4,7 +4,7 @@
 
 ### Second Brain
 
-- 🗄️ **[soma](https://github.com/alexjmiller5/soma)** - Schema-agnostic personal data store: local-first SQLite with an agent-friendly CLI
+- <img src="https://raw.githubusercontent.com/alexjmiller5/soma/main/worker/public/favicon.svg" width="16" height="16" alt=""> **[soma](https://github.com/alexjmiller5/soma)** - Schema-agnostic personal data store: local-first SQLite with an agent-friendly CLI
 - <img src="https://raw.githubusercontent.com/alexjmiller5/iris/main/apps/web/static/favicon.svg" width="16" height="16"> **[iris](https://github.com/alexjmiller5/iris)** - Local-first web, macOS and iOS clients for catalogued databases
 - 🧠 **[synapse](https://github.com/alexjmiller5/synapse)** - Intelligent middleware capturing my voice/text thoughts and filing them where they belong
 - ⚡ **[reflex](https://github.com/alexjmiller5/reflex)** - My second brain's automations codified as code: daily cron dispatcher + event-driven webhook receiver
