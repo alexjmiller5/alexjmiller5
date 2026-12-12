@@ -115,3 +115,9 @@
   <img align="left" src="https://github-stats-extended.vercel.app/api/top-langs/?username=alexjmiller5&theme=tokyonight&layout=compact" />
 </a>
 </div>
+
+<br clear="all">
+
+## Exercise activity
+
+[![Exercise activity with workout details](https://exercise-graph.nqipomyrjb.workers.dev/workout-details.svg)](https://exercise-graph.nqipomyrjb.workers.dev/workout-details)
