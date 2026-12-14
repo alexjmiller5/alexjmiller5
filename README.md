@@ -120,4 +120,4 @@
 
 ## Exercise activity
 
-[![Exercise activity with workout details](https://exercise-graph.nqipomyrjb.workers.dev/workout-details.svg)](https://exercise-graph.nqipomyrjb.workers.dev/workout-details)
+[![Exercise activity with workout details](https://exercise-graph.nqipomyrjb.workers.dev/workout-details.svg?title=off)](https://exercise-graph.nqipomyrjb.workers.dev/workout-details)
