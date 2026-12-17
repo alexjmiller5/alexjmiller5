@@ -29,6 +29,7 @@
 - ☁️ **[vm-fleet](https://github.com/alexjmiller5/vm-fleet)** - Terraform + NixOS flake for my OCI Always-Free ARM VM fleet
 - 🔭 **[change-detection-deployment](https://github.com/alexjmiller5/change-detection-deployment)** - changedetection.io on NixOS/OCI with Tailscale Funnel for public HTTPS
 - 🛜 **[nixos-ocp-tailscale-vm-iac](https://github.com/alexjmiller5/nixos-ocp-tailscale-vm-iac)** - nixos-infect + Tailscale on an OCI free-tier VM
+- 🐖 **[hogs](https://github.com/alexjmiller5/hogs)** - Shows what is hogging a Mac's disk, says what looks removable, and cleans it on request
 
 ### AI Agents
 
@@ -43,6 +44,7 @@
 - ⚙️ **[modal-service](https://github.com/alexjmiller5/modal-service)** - Template for Python services on Modal: HTTP webhook, background workers, optional cron
 - 🖥️ **[mini-job](https://github.com/alexjmiller5/mini-job)** - Template for Mac mini launchd jobs needing residential IP, Apple data, or local hardware
 - 📱 **[ios-app](https://github.com/alexjmiller5/ios-app)** - Template for personal iOS apps installed by cable with 1-year Ad Hoc signing
+- ⌨️ **[cli](https://github.com/alexjmiller5/cli)** - Template for command-line tools that people and coding agents can both use
 
 ### Apps
 
