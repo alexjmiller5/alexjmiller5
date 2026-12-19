@@ -13,7 +13,7 @@
 - 📰 **[media-center](https://github.com/alexjmiller5/media-center)** - Daily poller pulling TV episodes, YouTube uploads, and feed articles into soma
 - <img src="https://raw.githubusercontent.com/alexjmiller5/bookmarks-sync/main/src/lib/assets/favicon.svg" width="16" height="16"> **[bookmarks-sync](https://github.com/alexjmiller5/bookmarks-sync)** - Two-way sync between GitHub stars and lists and Soma bookmarks and tags
 - 🎵 **[music-sync](https://github.com/alexjmiller5/music-sync)** - My music catalog materialized as rule-driven Spotify playlists
-- 🏃 **[strava-sync](https://github.com/alexjmiller5/strava-sync)** - My Strava runs and rides mirrored into soma cardio workouts via webhooks
+- 🏃 **[strava-sync](https://github.com/alexjmiller5/strava-sync)** - Imports Strava's bulk export into soma cardio workouts
 - <img src="https://raw.githubusercontent.com/alexjmiller5/birthdays/main/ios/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png" width="16" height="16"> **[birthdays](https://github.com/alexjmiller5/birthdays)** - Native iPhone birthday notifications backed by Soma
 
 ### Dashboards
@@ -45,6 +45,9 @@
 - ⚙️ **[modal-service](https://github.com/alexjmiller5/modal-service)** - Template for Python services on Modal: HTTP webhook, background workers, optional cron
 - 🖥️ **[mini-job](https://github.com/alexjmiller5/mini-job)** - Template for Mac mini launchd jobs needing residential IP, Apple data, or local hardware
 - 📱 **[ios-app](https://github.com/alexjmiller5/ios-app)** - Template for personal iOS apps installed by cable with 1-year Ad Hoc signing
+- 💻 **[macos-app](https://github.com/alexjmiller5/macos-app)** - Template for personal macOS apps: XcodeGen plus tag-driven CI that signs, notarizes, and ships via Homebrew cask
+- 🧩 **[chrome-extension](https://github.com/alexjmiller5/chrome-extension)** - Template for personal Chrome extensions installed manually via dev-mode load-unpacked
+- 🏪 **[webstore-extension](https://github.com/alexjmiller5/webstore-extension)** - Template for Chrome extensions published to the Chrome Web Store via tag-driven GitHub Actions
 - ⌨️ **[cli](https://github.com/alexjmiller5/cli)** - Template for command-line tools that people and coding agents can both use
 
 ### Apps
@@ -89,7 +92,6 @@
 
 ### Legacy
 
-- 💸 **[finance-sync](https://github.com/alexjmiller5/finance-sync)** - Direct bank scrapers for transactions & investments, no aggregators - superseded by finance-scrape and networth
 - 🪟 **[workspace-snapshot](https://github.com/alexjmiller5/workspace-snapshot)** - Hammerspoon Spoon for saving and restoring macOS window workspaces
 - 🗺️ **[blueprint](https://github.com/alexjmiller5/blueprint)** - Declarative macOS configuration & backup tool - watches configured files, snapshots per-module, auto-commits
 - 📊 **[stacked-task-chart](https://github.com/alexjmiller5/stacked-task-chart)** - Stacked line chart of task completion over time
