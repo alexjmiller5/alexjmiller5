@@ -57,6 +57,7 @@
 
 ### Personal Automation
 
+- 🏦 **[finance-scrape](https://github.com/alexjmiller5/finance-scrape)** - Logs into bank, card and points sites over CDP and loads what they show into soma
 - 📅 **[calendar-feeds](https://github.com/alexjmiller5/calendar-feeds)** - Tasks, trips, and events in iCal feeds and Google Calendar
 - 📷 **[shared-album-reminders](https://github.com/alexjmiller5/shared-album-reminders)** - Shared photo album reminder planning with a daily macOS module
 - ⌨️ **[ios-shortcuts](https://github.com/alexjmiller5/ios-shortcuts)** - iOS Shortcuts written in the Cherri language
@@ -88,7 +89,7 @@
 
 ### Legacy
 
-- 💸 **[finance-sync](https://github.com/alexjmiller5/finance-sync)** - Direct bank scrapers for transactions & investments, no aggregators - superseded by networth
+- 💸 **[finance-sync](https://github.com/alexjmiller5/finance-sync)** - Direct bank scrapers for transactions & investments, no aggregators - superseded by finance-scrape and networth
 - 🪟 **[workspace-snapshot](https://github.com/alexjmiller5/workspace-snapshot)** - Hammerspoon Spoon for saving and restoring macOS window workspaces
 - 🗺️ **[blueprint](https://github.com/alexjmiller5/blueprint)** - Declarative macOS configuration & backup tool - watches configured files, snapshots per-module, auto-commits
 - 📊 **[stacked-task-chart](https://github.com/alexjmiller5/stacked-task-chart)** - Stacked line chart of task completion over time
