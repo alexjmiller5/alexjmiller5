@@ -30,6 +30,7 @@
 - 🔭 **[change-detection-deployment](https://github.com/alexjmiller5/change-detection-deployment)** - changedetection.io on NixOS/OCI with Tailscale Funnel for public HTTPS
 - 🛜 **[nixos-ocp-tailscale-vm-iac](https://github.com/alexjmiller5/nixos-ocp-tailscale-vm-iac)** - nixos-infect + Tailscale on an OCI free-tier VM
 - 🐖 **[hogs](https://github.com/alexjmiller5/hogs)** - Shows what is hogging a Mac's disk, says what looks removable, and cleans it on request
+- 🧹 **[compliance](https://github.com/alexjmiller5/compliance)** - Ad hoc compliance review CLI for file names, Apple Notes, 1Password metadata, projects and Chrome tab groups
 
 ### AI Agents
 
