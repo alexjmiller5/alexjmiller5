@@ -45,6 +45,7 @@
 - ⚙️ **[modal-service](https://github.com/alexjmiller5/modal-service)** - Template for Python services on Modal: HTTP webhook, background workers, optional cron
 - 🖥️ **[mini-job](https://github.com/alexjmiller5/mini-job)** - Template for Mac mini launchd jobs needing residential IP, Apple data, or local hardware
 - 📱 **[ios-app](https://github.com/alexjmiller5/ios-app)** - Template for personal iOS apps installed by cable with 1-year Ad Hoc signing
+- 🍎 **[appstore-app](https://github.com/alexjmiller5/appstore-app)** - Template for iOS apps distributed through TestFlight and the App Store with tag-driven CI promotion
 - 💻 **[macos-app](https://github.com/alexjmiller5/macos-app)** - Template for personal macOS apps: XcodeGen plus tag-driven CI that signs, notarizes, and ships via Homebrew cask
 - 🧩 **[chrome-extension](https://github.com/alexjmiller5/chrome-extension)** - Template for personal Chrome extensions installed manually via dev-mode load-unpacked
 - 🏪 **[webstore-extension](https://github.com/alexjmiller5/webstore-extension)** - Template for Chrome extensions published to the Chrome Web Store via tag-driven GitHub Actions
