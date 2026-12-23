@@ -37,6 +37,7 @@
 - 🔔 **[agent-wake](https://github.com/alexjmiller5/agent-wake)** - Durable wake notifications and Rex waiting tabs for coding agents
 - 🤖 **[agent-config-public](https://github.com/alexjmiller5/agent-config-public)** - Agent-agnostic AI agent skills, the shareable half of my agent configuration
 - 🚀 **[agent-dispatch](https://github.com/alexjmiller5/agent-dispatch)** - Sends a task straight to an AI agent: each task marked for dispatch opens an agent session in a new Rex tab
+- 📬 **[agent-email](https://github.com/alexjmiller5/agent-email)** - Delivers expected email to the coding agent working on its task
 - ✅ **[verdict](https://github.com/alexjmiller5/verdict)** - Review pages an agent publishes and a person answers in the browser
 
 ### Project Templates
