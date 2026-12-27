@@ -64,6 +64,7 @@
 
 - 🏦 **[finance-scrape](https://github.com/alexjmiller5/finance-scrape)** - Logs into bank, card and points sites over CDP and loads what they show into soma
 - 📅 **[calendar-feeds](https://github.com/alexjmiller5/calendar-feeds)** - Tasks, trips, and events in iCal feeds and Google Calendar
+- 📈 **[investment-prices](https://github.com/alexjmiller5/investment-prices)** - Daily closing prices for the securities in my Soma database
 - 📷 **[shared-album-reminders](https://github.com/alexjmiller5/shared-album-reminders)** - Shared photo album reminder planning with a daily macOS module
 - ⌨️ **[ios-shortcuts](https://github.com/alexjmiller5/ios-shortcuts)** - iOS Shortcuts written in the Cherri language
 - 🔨 **[hammerspoon](https://github.com/alexjmiller5/hammerspoon)** - My Hammerspoon config: global & app-based macOS hotkeys with per-machine profiles
