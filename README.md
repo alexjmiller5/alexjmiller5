@@ -36,7 +36,7 @@
 
 ### AI Agents
 
-- 🔔 **[vagus](https://github.com/alexjmiller5/vagus)** - Durable wakes for coding agents: conditions and timers that message the waiting conversation
+- 🔔 **[vagus](https://github.com/alexjmiller5/vagus)** - Durable wakes and time rules for coding agents: a condition, a time of day or a due date tells the right conversation or starts an agent
 - 🤖 **[agent-config-public](https://github.com/alexjmiller5/agent-config-public)** - Agent-agnostic AI agent skills, the shareable half of my agent configuration
 - 🚀 **[axon](https://github.com/alexjmiller5/axon)** - Sends a task straight to an AI agent: each soma task marked for dispatch opens an agent session in a new Rex tab
 - 📬 **[dendrite](https://github.com/alexjmiller5/dendrite)** - Brings expected email and other watched changes to the coding agent working on the task
