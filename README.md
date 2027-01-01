@@ -5,11 +5,12 @@
 ### Second Brain
 
 - <img src="https://raw.githubusercontent.com/alexjmiller5/soma/main/worker/public/favicon.svg" width="16" height="16" alt=""> **[soma](https://github.com/alexjmiller5/soma)** - Schema-agnostic personal data store: local-first SQLite with an agent-friendly CLI
-- <img src="https://raw.githubusercontent.com/alexjmiller5/iris/main/apps/web/static/favicon.svg" width="16" height="16"> **[iris](https://github.com/alexjmiller5/iris)** - Local-first web, macOS and iOS clients for catalogued databases
-- 🧠 **[synapse](https://github.com/alexjmiller5/synapse)** - Intelligent middleware capturing my voice/text thoughts and filing them where they belong
-- ⚡ **[reflex](https://github.com/alexjmiller5/reflex)** - My second brain's automations codified as code: daily cron dispatcher + event-driven webhook receiver
+- <img src="https://raw.githubusercontent.com/alexjmiller5/iris/main/apps/web/static/favicon.svg" width="16" height="16"> **[iris](https://github.com/alexjmiller5/iris)** - Local-first web and macOS workspace for catalogued soma databases
+- 🧠 **[synapse](https://github.com/alexjmiller5/synapse)** - Captures my thoughts as soma tasks and hands each one to an agent
+- ⚡ **[reflex](https://github.com/alexjmiller5/reflex)** - Recurring tasks, reminders and event rules over soma
 - 👥 **[people-sync](https://github.com/alexjmiller5/people-sync)** - Consolidates every contact source (Apple, Google, Instagram, Snapchat, LinkedIn, Facebook) into my soma people estate
 - 📍 **[findmy-cli](https://github.com/alexjmiller5/findmy-cli)** - Reads Find My people, devices and items through macOS accessibility and appends friends' city checks to soma
+- 🗺️ **[places-sync](https://github.com/alexjmiller5/places-sync)** - Keeps Google Maps saved lists in step with my soma places
 - 📰 **[media-center](https://github.com/alexjmiller5/media-center)** - Daily poller pulling TV episodes, YouTube uploads, and feed articles into soma
 - <img src="https://raw.githubusercontent.com/alexjmiller5/bookmarks-sync/main/src/lib/assets/favicon.svg" width="16" height="16"> **[bookmarks-sync](https://github.com/alexjmiller5/bookmarks-sync)** - Two-way sync between GitHub stars and lists and Soma bookmarks and tags
 - 🎵 **[music-sync](https://github.com/alexjmiller5/music-sync)** - My music catalog materialized as rule-driven Spotify playlists
@@ -26,6 +27,7 @@
 
 - ❄️ **[nix-config](https://github.com/alexjmiller5/nix-config)** - Declarative macOS machine configs with nix-darwin + home-manager (runs my mac mini)
 - 🍺 **[homebrew-tap](https://github.com/alexjmiller5/homebrew-tap)** - Distribution channel for my personal macOS apps, casks auto-published by each app's release workflow
+- <img src="https://raw.githubusercontent.com/alexjmiller5/install-page/main/src/lib/assets/favicon.svg" width="16" height="16"> **[install-page](https://github.com/alexjmiller5/install-page)** - Private over-the-air install page for signed iPhone builds on a Cloudflare Worker
 - ☁️ **[vm-fleet](https://github.com/alexjmiller5/vm-fleet)** - Terraform + NixOS flake for my OCI Always-Free ARM VM fleet
 - 🔭 **[change-detection-deployment](https://github.com/alexjmiller5/change-detection-deployment)** - changedetection.io on NixOS/OCI with Tailscale Funnel for public HTTPS
 - 🛜 **[nixos-ocp-tailscale-vm-iac](https://github.com/alexjmiller5/nixos-ocp-tailscale-vm-iac)** - nixos-infect + Tailscale on an OCI free-tier VM
@@ -34,11 +36,12 @@
 
 ### AI Agents
 
-- 🔔 **[agent-wake](https://github.com/alexjmiller5/agent-wake)** - Durable wake notifications and Rex waiting tabs for coding agents
+- 🔔 **[vagus](https://github.com/alexjmiller5/vagus)** - Durable wakes for coding agents: conditions and timers that message the waiting conversation
 - 🤖 **[agent-config-public](https://github.com/alexjmiller5/agent-config-public)** - Agent-agnostic AI agent skills, the shareable half of my agent configuration
-- 🚀 **[agent-dispatch](https://github.com/alexjmiller5/agent-dispatch)** - Sends a task straight to an AI agent: each task marked for dispatch opens an agent session in a new Rex tab
-- 📬 **[agent-email](https://github.com/alexjmiller5/agent-email)** - Delivers expected email to the coding agent working on its task
-- ✅ **[verdict](https://github.com/alexjmiller5/verdict)** - Review pages an agent publishes and a person answers in the browser
+- 🚀 **[axon](https://github.com/alexjmiller5/axon)** - Sends a task straight to an AI agent: each soma task marked for dispatch opens an agent session in a new Rex tab
+- 📬 **[dendrite](https://github.com/alexjmiller5/dendrite)** - Brings expected email and other watched changes to the coding agent working on the task
+- <img src="https://raw.githubusercontent.com/alexjmiller5/cortex/main/src/cortex/static/favicon.svg" width="16" height="16"> **[cortex](https://github.com/alexjmiller5/cortex)** - Review pages an agent publishes and a person answers in the browser
+- 🔐 **[agent-1password-auth](https://github.com/alexjmiller5/agent-1password-auth)** - 1Password CLI auth for coding agents on macOS: operator-vault routing and approval-gated user sessions
 
 ### Project Templates
 
@@ -76,7 +79,7 @@
 - 📄 **[page-archiver](https://github.com/alexjmiller5/page-archiver)** - Capture public web pages as self-contained HTML and PNG with durable local intake
 - ⏳ **[screentime-backup](https://github.com/alexjmiller5/screentime-backup)** - Weekly launchd snapshots of the macOS Screen Time databases
 - 📞 **[callhistory-backup](https://github.com/alexjmiller5/callhistory-backup)** - Weekly snapshots of macOS call & FaceTime history (nix-darwin module)
-- 🩵 **[sticker-sync](https://github.com/alexjmiller5/sticker-sync)** - Weekly launchd sync of iMessage stickers into Documents as plain files
+- 🩵 **[sticker-sync](https://github.com/alexjmiller5/sticker-sync)** - Weekly launchd sync of iMessage stickers to plain files you own
 
 ### Business Experiments
 

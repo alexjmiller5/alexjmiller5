@@ -1,0 +1,25 @@
+name: Fix renamed repos
+on:
+  schedule:
+    - cron: "17 9 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - id: fix
+        run: python3 scripts/fix_renamed_repos.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - if: always() && steps.fix.outcome != 'skipped'
+        run: |
+          git diff --quiet README.md && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Follow renamed repos in the README"
+          git push
